@@ -51,7 +51,7 @@ export const IMG = {
   team: [
     `${B}team/raeanne.png`,    // Raeanne Alexa Ravida
     `${B}team/charlotte.png`,  // Charlotte Arriane De Vera
-    `${B}team/hailey.png`,     // Hailey Jade Cristobal
+    `${B}team/6vvdgzbe9j241.png`,     // Hailey Jade Cristobal
     `${B}team/yumee.png`,      // Yumee Lena Mauring
     `${B}team/gene.png`,       // Gene Lae Angella Bravo
   ],
