@@ -1,4 +1,6 @@
 # Cat-Adoption-Site---WebDev-Finals
+frontend is deployed: https://pawsitivelyy.vercel.app
+
 An interactive website created as a final project for the completion of COMP 016 – Web Development. A centralized, database-driven web application designed to connect accredited and partnered cat shelters for potential adopters.
 
 Backend requires Node 22 LTS. Run: cd backend, npm install, node seed.js, npm run dev
